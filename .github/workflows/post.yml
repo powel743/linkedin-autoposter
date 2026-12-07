@@ -2,8 +2,8 @@ name: LinkedIn Auto-Poster
 
 on:
   schedule:
-    # 03:00 UTC daily = 06:00 EAT (Nairobi)
-    - cron: '0 3 * * *'
+      # 05:07 UTC daily = 08:07 EAT (Nairobi)
+    - cron: '7 5 * * *'
   workflow_dispatch: {}
 
 permissions:
